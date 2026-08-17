@@ -1,12 +1,21 @@
-# GridStat 2.1
+# GridStat 2.2
 
-This build combines the Record Play repair with an explicit offline-first service worker.
+Offline-first high-school football statistics PWA prototype.
 
-## GitHub Pages
-Put every file in this folder at the repository root. Open the HTTPS GitHub Pages URL on iPad Safari. Leave it open online until the green **Offline Ready** notice appears. Then add it to the Home Screen.
+## New in 2.2
+- Dedicated Team & Season Setup screen.
+- New Season confirmation.
+- School, season year, level, team, opponent, date, and home/away fields.
+- Persistent local season identity.
+- Editable roster.
+- Offline-ready service worker indicator.
+- Game, drive, offense, defense, special-teams and backup views.
 
-## Offline test
-With Offline Ready visible: turn on Airplane Mode, close GridStat from the app switcher, then reopen it from the Home Screen. It should load without a network connection. Test a play before game day.
+## Hartselle setup
+Use Setup to enter Hartselle High School, 2026, Varsity. Do not use New Season after entering real data unless you have exported a backup.
+
+## Deployment
+Upload all files to the root of a GitHub Pages repository. Open the HTTPS Pages URL in Safari while online. Wait for `Offline Ready`, then Add to Home Screen. Verify Airplane Mode before game day.
 
 ## Important
-GridStat is NFHS-oriented, not NFHS-certified. Validate final statistics against your state association's reporting requirements before official use.
+This is an NFHS-oriented prototype, not an official NFHS-certified statistical product. Validate state-specific reporting before official submission.
